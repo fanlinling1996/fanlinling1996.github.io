@@ -7,16 +7,16 @@ redirect_from:
 - /about.html
 ---
 
-I am a researcher in rock mechanics and geomechanics at <a href="https://www.manchester.ac.uk/" style="text-decoration: none;" target="_blank">The University of Manchester (UoM)</a>, UK, with a postdoctoral appointment from January 2027.
+I am now a postdoctoral researcher in rock mechanics and geomechanics at <a href="https://www.manchester.ac.uk/" style="text-decoration: none;" target="_blank">The University of Manchester (UoM)</a>, UK.
 
 My research investigates how geological heterogeneity and coupled physical processes govern deformation, failure, and fluid transport in geomaterials across spatial scales. By integrating laboratory experiments, microstructural characterisation, and physics-based computational modelling, I seek to develop a mechanistic understanding of fracture propagation, fault instability, and permeability evolution, with implications for sustainable subsurface energy development and resilient geotechnical engineering.
 
-My doctoral research focused on fluid-driven rupture of veined rocks, from hydraulic fracture propagation to fault reactivation. My postdoctoral research focuses on shear deformation and permeability evolution in granular fault gouges. Prior to my PhD, I investigated soil conditioning and fluid transport in the context of EPB shield tunnelling at <a href="https://en.wikipedia.org/wiki/Central_South_University" style="text-decoration: none;" target="_blank">Central South University</a>.
+My doctoral research focused on fluid-driven rupture of veined rocks, from hydraulic fracture propagation to fault reactivation. Prior to my PhD, I investigated soil conditioning and fluid transport in the context of EPB shield tunnelling at <a href="https://en.wikipedia.org/wiki/Central_South_University" style="text-decoration: none;" target="_blank">Central South University</a>.
 
 Professional Appointments
 ======
-* **From Jan 2027**
-  * Postdoctoral Researcher, Royal Society-funded project: *Fracture Evolution in Coupled Subsurface Environments*
+* **2026–present**
+  * Postdoctoral Researcher
   * The University of Manchester, UK
 * **2024–2026**
   * Graduate Teaching Assistant (Geotechnics 1, 3 and 4; Tools for Civil Engineers; Materials 1)
@@ -45,15 +45,13 @@ Educational Background
 
 Publications (\*Corresponding author)
 ======
-* **First- and corresponding-author publications**
+* **Dominant work**
 
-  [10] ___Ling, F.___, Duan, K., & Shang, J. (2026). Hydro-mechanical behavior of mineralized faults in granite during fluid injection: Insights from triaxial shear-flow experiments. Engineering Geology, 361, 108499. <a href="https://doi.org/10.1016/j.enggeo.2025.108499" target="_blank">[DOI]</a>
+  [9] ___Ling, F.___, Duan, K., & Shang, J. (2026). Hydro-mechanical behavior of mineralized faults in granite during fluid injection: Insights from triaxial shear-flow experiments. Engineering Geology, 361, 108499. <a href="https://doi.org/10.1016/j.enggeo.2025.108499" target="_blank">[DOI]</a>
 
-  [9] ___Ling, F.___, Kong, L., Yang, S., & Shang, J. (2026). Fluid injection protocols influence microseismic source mechanisms: Insights from fracture-vein interactions. International Journal of Rock Mechanics and Mining Sciences, 203, 106562. <a href="https://doi.org/10.1016/j.ijrmms.2026.106562" target="_blank">[DOI]</a>
+  [8] ___Ling, F.___, Kong, L., Yang, S., & Shang, J. (2026). Fluid injection protocols influence microseismic source mechanisms: Insights from fracture-vein interactions. International Journal of Rock Mechanics and Mining Sciences, 203, 106562. <a href="https://doi.org/10.1016/j.ijrmms.2026.106562" target="_blank">[DOI]</a>
 
-  [8] ___Ling, F.___, Kong, L., & Shang, J. (2026). A fully coupled thermo-hydro-mechanical model for hydraulic stimulation of geothermal reservoirs. Journal of Rock Mechanics and Geotechnical Engineering. <a href="https://doi.org/10.1016/j.jrmge.2026.11.010" target="_blank">[DOI]</a>
-
-  [7] Yang, H., Liu, P., ___Ling, F.\*___, Ji, F., & Chen, P. (2026). Intelligent construction for open-cut tunnel: Insight from mobile on-site factory method (MOFM). Advances in Civil Engineering, 2026(1), 9504977. <a href="https://doi.org/10.1155/adce/9504977" target="_blank">[DOI]</a>
+  [7] ___Ling, F.___, Kong, L., & Shang, J. (2026). A fully coupled thermo-hydro-mechanical model for hydraulic stimulation of geothermal reservoirs. Journal of Rock Mechanics and Geotechnical Engineering. <a href="https://doi.org/10.1016/j.jrmge.2026.11.010" target="_blank">[DOI]</a>
 
   [6] ___Ling, F.___, Duan, K., Sone, H., & Shang, J. (2025). Mineralogy controls on injection-induced fault slip. Geophysical Research Letters, 52, e2025GL117780. <a href="https://doi.org/10.1029/2025GL117780" target="_blank">[DOI]</a> (Wiley Top Viewed Article 2025)
 
@@ -67,7 +65,9 @@ Publications (\*Corresponding author)
 
   [1] ___Ling, F.___, Wang, S., Hu, Q., Huang, S., & Feng, Z. (2022). Effect of bentonite slurry on the function of foam for changing the permeability characteristics of sand under high hydraulic gradients. Canadian Geotechnical Journal, 59(7), 1061–1070. <a href="https://doi.org/10.1139/cgj-2021-0196" target="_blank">[DOI]</a>
 
-* **Other co-authored publications**
+* **Other participant work**
+
+  [6] Yang, H., Liu, P., ___Ling, F.\*___, Ji, F., & Chen, P. (2026). Intelligent construction for open-cut tunnel: Insight from mobile on-site factory method (MOFM). Advances in Civil Engineering, 2026(1), 9504977. <a href="https://doi.org/10.1155/adce/9504977" target="_blank">[DOI]</a>
 
   [5] Kong, L., Li, B. Q., ___Ling, F.___, Kumari, W. G. P., Ranjith, P. G., & Shang, J. (2026). CO2 fracturing in pre-conditioned reservoir rocks maximizes geothermal extraction potential while minimizing induced seismicity. Rock Mechanics and Rock Engineering. <a href="https://doi.org/10.1007/s00603-026-05652-3" target="_blank">[DOI]</a>
 
@@ -81,7 +81,6 @@ Publications (\*Corresponding author)
 
 Honours and Awards
 ======
-[17] Nomination for the 2028 ISRM Rocha Medal by the British Geotechnical Association (2026)
 
 [16] Henry Lester Trust Grant (2026)
 
