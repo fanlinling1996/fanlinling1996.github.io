@@ -114,4 +114,9 @@ Honours and Awards
 
 [01] Third-class Scholarship, Jilin University (2016)
 
+Visitor Map
+======
+
+<p><a href="https://info.flagcounter.com/Kufn" target="_blank" rel="noopener"><img src="https://s05.flagcounter.com/map/Kufn/size_l/txt_000000/border_FFFFFF/pageviews_0/viewers_3/flags_0/" alt="Visitor map showing countries and regions" style="display: block; max-width: 100%; height: auto; border: 0;"></a></p>
+
 ![Page Views](https://visitor-badge.laobi.icu/badge?page_id=fanlinling1996.fanlinling1996)
