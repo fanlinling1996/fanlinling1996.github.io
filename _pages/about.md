@@ -117,6 +117,6 @@ Honours and Awards
 Visitor Map
 ======
 
-<p><a href="https://info.flagcounter.com/Kufn" target="_blank" rel="noopener"><img src="https://s05.flagcounter.com/map/Kufn/size_l/txt_000000/border_FFFFFF/pageviews_0/viewers_3/flags_0/" alt="Visitor map showing countries and regions" style="display: block; max-width: 100%; height: auto; border: 0;"></a></p>
+<p style="margin-bottom: 1em;"><a href="https://www.visitordots.com/details/vd_oFHHGsa7DLpk5Zeeh5u107BI" target="_blank" rel="noopener"><img src="https://map.visitordots.com/vmap/152369062805352.png" alt="Locations of site visitors" style="display: block; width: 100%; max-width: 680px; height: auto; border: 0;"></a><small><a href="https://www.visitordots.com/create?widget=map&amp;theme_key=white-gray-dots&amp;dot_color=teal&amp;dot_shape=circle&amp;flag_theme=light&amp;columns=4&amp;maximum=24&amp;layout=feature&amp;from=widget" target="_blank" rel="noopener">Get a free visitor map like this</a></small></p>
 
 ![Page Views](https://visitor-badge.laobi.icu/badge?page_id=fanlinling1996.fanlinling1996)
